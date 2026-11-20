@@ -2,7 +2,7 @@
   {
     "term": "Design basis (DB)",
     "expansion": "",
-    "definition": "a written, bounded, consequence-anchored commitment to what a system is engineered to withstand. It names the consequences that must not happen and the bounded set of conditions the system is built to survive, and it serves as the yardstick every adequacy argument is measured against. Borrowed from nuclear safety engineering."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Consequence-anchored root",
@@ -42,7 +42,7 @@
   {
     "term": "Bright Line",
     "expansion": "",
-    "definition": "the boundary, defined in the AI-DB, past which the AI's action could reach the facility's must-not-happen consequences; the seam where the AI design basis fastens to the facility's. Must be *bright* — observably crossed or not. (Written as two words, no hyphen, in the governance sense — the consequence-reachability seam.) Defined in FD-BL (*The Bright Line*) as a threshold on actions: each action is placed above or below the line on its own consequence."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Criticality band",
@@ -57,12 +57,12 @@
   {
     "term": "Command Broker (CB-)",
     "expansion": "",
-    "definition": "The Broker for industrial and control settings: the qualified human who gives the substantive, attributable authorization the Bright Line requires before an above-line action executes. Defined as a role, not a component, in FD-BR (*The Broker*), which pairs it to FD-BL (*The Bright Line*). It works with the **Gate**, the enforcement interlock that makes an above-line action impossible to execute without authorization; the Gate never authorizes and never stands in for the Broker. The course's result is that the Command Broker is also the **arbiter of design basis collisions**: where both the FC-DB and the AI-DB have a legitimate claim on the same decision, the Broker settles it at decision speed, since neither basis outranks the other. Distinct from the CDB- communications design basis."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). On this course: the Command Broker is also the **arbiter of design basis collisions**. Where both the FC-DB and the AI-DB have a legitimate claim on the same decision, the Broker settles it at decision speed, since neither basis outranks the other. Distinct from the CDB- communications design basis."
   },
   {
     "term": "The Broker (FD-BR)",
     "expansion": "",
-    "definition": "The role-type, defined in FD-BR (*The Broker*), that discharges a Bright Line's authorization obligation: a qualified human, not an office, a software component, or a procedure telling someone to confirm. Each Broker is paired to one Line, and the role does not transfer between Lines. There are two instantiations: the **Command Broker**, paired to FD-BL (*The Bright Line*), and the **Influence Broker**, paired to the surveillance Bright Line. With the Line and the Gate, the Broker completes the enforcement triad: the Line places the obligation, the Gate enforces it, and the Broker authorizes."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Managed interface",
@@ -82,22 +82,22 @@
   {
     "term": "Mode of Discharge (FD-BL-D1)",
     "expansion": "",
-    "definition": "The determination under FD-BL (*The Bright Line*) of whether the Command Broker's authorization may, for a narrow class of above-line actions, be discharged *in advance* rather than in the moment. It may, if and only if three conditions all hold. R1: the whole safety case lives in a formally verified gatekeeper that the proposing AI can neither modify nor bypass. R2: the gatekeeper's acceptance set is proven safe over state, trajectory and rate, so that *which* action is chosen, and not merely *whether* it is allowed, is bounded. R3: changes *to* the pre-authorized envelope are excluded. The human authorization is not skipped but relocated in time: a qualified human authorized the envelope and accepted the proof. Where the proof fails, the action takes in-the-moment authorization. Formerly listed here as *Advance discharge*."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Indication Integrity (FD-BL-D2)",
     "expansion": "",
-    "definition": "the determination that an authorization is bounded only if the state it is granted against is real. Generative output that can ground an above-line authorization must be traceable to independently verifiable values (I2) and must not be the sole basis for it (I3); a broker or gatekeeper acting on a corrupted or drifted picture is *confident and wrong*."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Pre-authorized envelope / operating band (FD-EV)",
     "expansion": "",
-    "definition": "the terminology reservation. **\"Envelope\"** is reserved for the *authorization* object (the region within which an above-line action is pre-authorized; changing it is an R3 event); the *monitoring* object — a region of normal operation whose violation is a runtime event to detect — is the **operating band**. Distinct from the *adversary envelope* of the design-basis method (the bounded threat set), which is a different concept."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Foundational Definitions (FD-)",
     "expansion": "",
-    "definition": "The governing layer the whole corpus conforms to, held as one dated edition, currently the **October 2026 Edition**. Each idea is defined once, and every other document cites it by name and section rather than restating it; where wording differs, the definition governs. The five definitions are FD-BL (*The Bright Line*), FD-LD (*Layer Decomposition and Determinism*), FD-EV (*The Envelope*), FD-BR (*The Broker*) and FD-LS (*Local Sovereignty*). Two determinations sit under the Bright Line and settle questions it left open: FD-BL-D1 (*Mode of Discharge*) and FD-BL-D2 (*Indication Integrity*). They are not definitions. The course's primitives are the teaching form of these instruments."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Governing Stack Register (FD-REG)",
@@ -107,7 +107,7 @@
   {
     "term": "Facility class",
     "expansion": "",
-    "definition": "a carved category of facilities alike enough in consequence and adversary profile that a single design basis can serve the whole category. Justified by the strategic-significance boundary."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Strategic-significance boundary",
@@ -127,7 +127,7 @@
   {
     "term": "Local Sovereignty",
     "expansion": "",
-    "definition": "A property of a protective function, defined in FD-LS (*Local Sovereignty*): the function executes on physical law, is colocated with the asset it protects, and requires no authority from any reachable system to act. It is a property of a function, not of a device, and all three conditions must hold. The burden of proof is on the intermediation, not on the independence. Embodied by the Aurora Disruptor."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). On this course it is embodied by the **Aurora Disruptor**."
   },
   {
     "term": "Aurora Disruptor",
@@ -162,32 +162,32 @@
   {
     "term": "Robust",
     "expansion": "",
-    "definition": "Able to keep performing a critical function, without degradation, under the hazards and loads in its design basis. Robustness is measured as *margin*. It is a design-basis property: past the design basis, a robust system may fail abruptly. Robustness is the engineering property that deterrence by denial rests on. Contrast **Resilient**."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Resilient",
     "expansion": "",
-    "definition": "Able to hold a defined minimum level of a critical function while degraded, and to restore full function within a defined time. Resilience is measured *over time*: how far function drops, for how long, and how fast it recovers. It governs events beyond the design basis, or events the design basis did not anticipate, and it is the engineering property behind deterrence by resilience. Contrast **Robust**."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Redundant",
     "expansion": "",
-    "definition": "Having more than one means of performing a function. Redundancy protects against random, independent failures but not against a common cause: identical channels share the same weaknesses, including the same cyber exploit. Redundancy is not robustness unless the redundant means are also **Diverse** and **Independent**."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Diverse",
     "expansion": "",
-    "definition": "Performing the same function by means that differ in principle, technology, supplier or dependency, so that no single cause can defeat them all. Diversity is the defense against *common-cause failure*. Examples: a digital controller backed by a hard-wired interlock; chlorination with an independent backup feed; fiber backed by licensed radio."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Independent",
     "expansion": "",
-    "definition": "Free of shared dependencies (power, communications, software, location, staff or vendor), so that the failure of one means cannot cause the failure of another. Without independence, diversity exists on paper but not in practice. The course's *independent barriers* and *independent backstops* use the word in this sense."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). The course's *independent barriers* and *independent backstops* use the word in that sense."
   },
   {
     "term": "Robust and Diverse",
     "expansion": "",
-    "definition": "A design principle from nuclear safety that applies across all critical infrastructure sectors. Each critical function is protected by means strong enough to withstand its design basis, and different and independent enough that no single physical, cyber or supply-chain cause defeats them all. It is the design-basis foundation that resilience builds on: Robust and Diverse limits how often and how badly a function degrades; resilience governs what happens when it degrades anyway."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Founding gap",
