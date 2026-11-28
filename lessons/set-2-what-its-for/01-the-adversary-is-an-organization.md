@@ -108,4 +108,4 @@ Next lesson: Lesson 2 of this set, on the Access Teams, is being written for the
 
 18 November 2026: published on Substack, in the Lessons section, as lesson 1 of 4 in Set Two: What It's For.
 
-28 November 2026: carried into the course at version 1.5 from Project 0's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.
+28 November 2026: carried into the course at version 1.5 from the author's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.

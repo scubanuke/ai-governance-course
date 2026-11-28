@@ -57,6 +57,9 @@ ai-governance-course/
     set-2-what-its-for/
       01-the-adversary-is-an-organization.md
       README.md
+    set-3-what-it-takes-to-license-it/
+      01-a-license-is-a-finding.md
+      README.md
   core/
     module-0-orientation/
       00-founding-gap.md

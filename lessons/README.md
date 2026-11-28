@@ -26,6 +26,15 @@ Four lessons, the first published. Set One showed what the body of work is. Set 
 
 [Set Two overview](set-2-what-its-for/README.md)
 
+## Set Three: What It Takes to License It
+
+Eight lessons, the first in place. What it takes to license a small modular reactor in the United States, and where the design basis earns its keep at each step. This set teaches from the licensing site, *Licensing the Small Modular Reactor*, which governs wherever a lesson and the site differ.
+
+1. [A License Is a Finding](set-3-what-it-takes-to-license-it/01-a-license-is-a-finding.md): what a licensing decision is and who can move what. Its Substack companion is scheduled for 13 December 2026.
+2. to 8. To come.
+
+[Set Three overview](set-3-what-it-takes-to-license-it/README.md)
+
 ## How the lessons are kept
 
-Each lesson is carried here as it was published, with its publication date. The corpus it teaches keeps moving, so from time to time a lesson is refreshed to stay coherent with it. A refresh is made on the lesson's page here, and the page's revision record says what changed, when, and why. Where a page has been refreshed, it is the current text and the Substack post is the historical one.
+Each lesson is carried here as it was published, with its publication date, or, where the course is its first home, as the author approved it. The corpus it teaches keeps moving, so from time to time a lesson is refreshed to stay coherent with it. A refresh is made on the lesson's page here, and the page's revision record says what changed, when, and why. Where a page has been refreshed, it is the current text and the Substack post is the historical one.

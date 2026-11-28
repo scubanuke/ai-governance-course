@@ -1,0 +1,16 @@
+# Set Three: What It Takes to License It
+
+Someone wants to build a small modular reactor in the United States. What does it take to get a license, and where does a design basis earn its keep along the way? This set answers that question over eight lessons, and its thread is the value of the design basis at each step.
+
+The set teaches from the licensing site, *[Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013)*, and each lesson names the unit of that site it draws on. The lessons are introductions written for a general reader. The licensing site is the authority on everything it holds, and where a lesson and the site differ, the site governs.
+
+1. [A License Is a Finding](01-a-license-is-a-finding.md). What a licensing decision is, who can move what, the two regulatory worlds of safety and security, and why a small modular reactor is not a small large reactor. Its Substack companion is scheduled for 13 December 2026.
+2. To come: picking a design family, because the barriers a design credits decide which questions it has to answer.
+3. To come: the design basis as capital, something a later applicant can reference rather than pay for again.
+4. To come: inside the review, and what the staff actually reads.
+5. To come: the calculation from what escapes a damaged core to the size of the planning zone.
+6. To come: security licensing.
+7. To come: the military-action layer.
+8. To come: assembling the submittal, and the case for naming every gap with the vehicle that would close it.
+
+The earlier sets are [Set One: How the Work Fits Together](../set-1-how-the-work-fits-together/README.md) and [Set Two: What It's For](../set-2-what-its-for/README.md), which is still running. [All lessons](../README.md)
