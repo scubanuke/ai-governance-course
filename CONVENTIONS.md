@@ -50,9 +50,20 @@ Notes live in `resources/course-notes/`, one file per Note, and are cross-linked
 
 ## Versioning
 
-- The whole course carries a single version at the repository root (README and course-map), currently **1.1**.
+- The whole course carries a single version at the repository root (README and course-map), currently **1.5**.
 - Individual units do not carry their own version numbers in this repository; the course version governs.
 - When a unit changes materially, note it in a short changelog at the bottom of that unit rather than renaming the file.
+
+## Lessons
+
+The `lessons/` folder holds the Lessons, short pieces in the author's voice that first ran on Substack. They are a second way into the body of work, not part of the path from Module 0 to the Capstone, and they follow rules of their own.
+
+- **One folder per set.** A set takes one question and answers it over as many lessons as it needs, so sets differ in length. Folder: `set-N-slug`, the slug taken from the set's name (e.g. `set-1-how-the-work-fits-together`).
+- **One page per lesson,** prefixed with its number in the set (`01-`, `02-` …) and slugged from its full title. Every set folder has a `README.md` overview that lists every lesson in the set, including those not yet written. `lessons/README.md` is the index of all sets.
+- **Figures** live in `lessons/figures/` under their source filenames, and pages reference them relative to the page (`../figures/…`).
+- **As published, then kept coherent.** A lesson is carried here as it was published, with its publication date, and the live post is the record where an earlier draft differs. Links from one lesson to another point to the course pages. The corpus a lesson teaches keeps moving, so a lesson is refreshed from time to time to stay coherent with it. A refresh is made on the course page and recorded in that page's revision record, which says what changed, when, and why. Once refreshed, the course page is the current text and the Substack post is the historical one, and Project 0 is told so that the post's head note can say so.
+- **Every lesson page ends the same way:** *Where this sits in the course*, which links the modules the lesson draws on (or says plainly that no module covers it); *In this set*, with previous and next lessons, the set overview, and the index; and *Revision record*, at the end.
+- **Addresses are stable.** Project 0's head notes on the Substack posts point to these pages, so a lesson's filename does not change once published, the same rule as for units.
 
 ## Branch parity
 

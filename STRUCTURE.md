@@ -41,6 +41,22 @@ ai-governance-course/
     02-policy-deliverable-governance-analysis.md
     README.md
     shared-rubric.md
+  lessons/
+    README.md
+    figures/
+      FD-DBL_Figure_1_Design_Basis_Layers_v0_1.png
+      Lesson-02_Figure_The_Foundational_Definitions_Family_v0_3.png
+      Lesson-03_Figure_How_a_Rule_Gets_In_v0_1.png
+      Lesson-04_Figure_The_Map_v0_2.png
+    set-1-how-the-work-fits-together/
+      01-a-gizmo-some-accidents-and-someone-who-means-it.md
+      02-define-it-once.md
+      03-a-rule-has-to-earn-it.md
+      04-one-model-many-rulebooks.md
+      README.md
+    set-2-what-its-for/
+      01-the-adversary-is-an-organization.md
+      README.md
   core/
     module-0-orientation/
       00-founding-gap.md

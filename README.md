@@ -1,7 +1,7 @@
 # Design Basis for AI Governance
 ### A self-paced course in consequence-anchored governance for critical infrastructure
 
-**Version 1.4 — complete course**
+**Version 1.5 — complete course**
 Author: Timothy E. Roxey, Eclectic Technologies
 
 ---
@@ -37,6 +37,8 @@ You walk a common **core**, cross a **bridge** where your chosen sector stops be
 4. **Pick one branch.** OT if you want to *produce* a design basis or assessment; Policy if you want to *produce* a governance and consequence analysis. Same body of ideas, different lens.
 5. **Do the capstone.** Choose a real facility in your sector. Both branches analyze the *same* target; the deliverable differs by branch. A shared rubric grades the fundamentals.
 
+The **Lessons** sit beside this path rather than on it. If you arrived from a Substack post, the [Lessons index](lessons/README.md) shows every set, and each lesson points back into the modules it draws on.
+
 ## Who this is for
 
 Senior technical staff, policy practitioners, and engineers working in or around critical infrastructure who need to reason rigorously about AI in operational and institutional settings. The core assumes general technical literacy; the branches go deeper in their respective directions.
@@ -47,7 +49,7 @@ When you pick your sector at Module 0, the course does not require that prebuilt
 
 ## Status and roadmap
 
-This is **v1.4**, a complete static repository — every core module, the bridge, both branches, and the capstone are fully written, with a glossary, a reading list, and the Course Notes collection in `resources/`. Sector selection and progress are handled by reading the routing above and working through the folders in order.
+This is **v1.5**, a complete static repository — every core module, the bridge, both branches, and the capstone are fully written, with a glossary, a reading list, and the Course Notes collection in `resources/`. Sector selection and progress are handled by reading the routing above and working through the folders in order.
 
 A later version is planned to become a **live form** that gathers a student's progress and, on request, produces an email summarizing where they are in the course. The seed for that lives in [`resources/progress-tracker.md`](resources/progress-tracker.md). It is a design placeholder for now, not a working feature.
 
@@ -62,6 +64,7 @@ A later version is planned to become a **live form** that gathers a student's pr
 | `branches/ot-track/` | The operational-technology branch |
 | `branches/policy-track/` | The policy branch |
 | `capstone/` | The applied final project and shared rubric |
+| [`lessons/`](lessons/README.md) | The Lessons, in sets: short pieces that first ran on Substack, a second way into the body of work |
 | `resources/` | Glossary, reading list, **Course Notes** (`resources/course-notes/`), a fully worked example (water), progress-tracker seed |
 
 ---
@@ -72,6 +75,7 @@ A later version is planned to become a **live form** that gathers a student's pr
 
 ## Changelog
 
+- **v1.5 (2026-11-28) — The Lessons move into the course.** New `lessons/` folder, one folder per set and one page per lesson, with an index of all sets and an overview for each. Set One's four lessons and Set Two's first are carried as published on Substack, checked against the live posts, with links between lessons pointing to the course pages. A Lessons group sits in the side panel under the Course Map, so every set is visible from every page. Each Substack post becomes a companion that introduces its lesson and links here. The renderer now resolves images relative to their page, and images are sized to the page width. CONVENTIONS gains a Lessons section, including how a lesson is refreshed to stay coherent with the corpus. No module, branch, or capstone text changed.
 - **v1.4 (2026-10-13) — Command Broker unit conformed to The Broker (FD-BR).** Module 4 unit 02 rewritten: the Command Broker is the qualified human role that authorizes above-line actions; independence, determinism and minimality are now properties of the Gate, which enforces but never authorizes. New sections on why the Broker is a human, what makes an authorization count, and advance discharge under Mode of Discharge (FD-BL-D1). The arbiter result is unchanged. Module 4 README, course map and reviewer preview updated to match.
 - **v1.3 (2026-10-13) — Glossary conformed to the October 2026 Edition of the Foundational Definitions.** The foundational-instruments entry is now *Foundational Definitions*, naming all five definitions (FD-BL, FD-LD, FD-EV, FD-BR, FD-LS) and the two determinations under the Bright Line. New entries for *The Broker* (FD-BR) and the *Governing Stack Register* (FD-REG). FD-BL-D1 renamed from *Advance discharge* to *Mode of Discharge*. The Command Broker, Influence Broker, Proposer–Gate and Local Sovereignty entries now follow FD-BR and FD-LS: the Broker is a human role, the Gate enforces but never authorizes, and Local Sovereignty is a property of a protective function. Glossary only; no unit text changed.
 - **v1.2 (2026-10-13) — Glossary as a tap-to-define component; resilience vocabulary.** The glossary is now rendered from a single structured source, `resources/glossary-terms.json`, by the tap-to-define component ported from the SMR licensing site (tap, not hover, so it works on touch screens; one definition open at a time). The prose `resources/glossary.md` is retired. Six terms added to separate vocabulary that is commonly conflated: **Robust**, **Resilient**, **Redundant**, **Diverse**, **Independent**, and **Robust and Diverse** — the nuclear-safety design principle, applied across all critical infrastructure sectors, that resilience builds on. Robust and Resilient are tied to deterrence by denial and deterrence by resilience respectively. One sentence added to the deterrence-forms unit of the policy branch: redundancy counts toward denial only when the redundant means are diverse and independent.
