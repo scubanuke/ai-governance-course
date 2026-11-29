@@ -18,7 +18,7 @@ The decision is a written finding, made on a record, that there is reasonable as
 
 It is a *finding*, so it must have a basis, and the basis has to be in the record rather than in a reviewer's head. It is *written*, so it can be read, quoted, and disputed. It rests on *reasonable assurance* rather than certainty, because certainty is not on offer and a regime that pretended otherwise would be dishonest about what engineering can deliver. And it concerns *adequate protection*, a term of art for what is required whatever it costs.
 
-Here is the first place the design basis shows up. A finding needs something to rest on, and that something cannot be the applicant's good intentions or the reviewer's instinct. It has to be a stated claim about what the plant is designed to do and what it is designed to withstand, with the evidence attached. That is what a design basis is for. In the first lesson of Set One I described it in layers: the job the device is built to do, the accidents experience adds, and the adversary who means it. In a licensing room, those layers are the record the finding is written on.
+Here is the first place the design basis shows up. A finding needs something to rest on, and that something cannot be the applicant's good intentions or the reviewer's instinct. It has to be a stated claim about what the plant is designed to do and what it is designed to withstand, with the evidence attached. That is what a design basis is for. In the first lesson of Set One I described it in layers: the function the facility is built to perform, the accidents experience adds, and the adversary who means it. In a licensing room, those layers are the record the finding is written on.
 
 ## A written claim, tested in public
 
@@ -73,3 +73,5 @@ Next lesson: Lesson 2, on picking a design family, is to come.
 ## Revision record
 
 28 November 2026: placed in the course at version 1.6, ahead of its Substack companion, from the author's kit as approved on 20 November 2026. Links from this lesson to earlier lessons point to their pages in the course rather than to Substack. The opening note naming the licensing site as the governing source was added on the conditions agreed with the licensing site for hosting this set; the lesson text itself is unchanged.
+
+29 November 2026: refreshed at course version 1.7. In the paragraph recalling Set One's layers, "the job the device is built to do" now reads "the function the facility is built to perform". The design basis layers define the first layer as the function a facility performs, and "device" was narrower than the construct the lesson restates. The Substack companion does not carry the sentence. Nothing else changed.

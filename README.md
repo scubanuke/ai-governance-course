@@ -1,7 +1,7 @@
 # Design Basis for AI Governance
 ### A self-paced course in consequence-anchored governance for critical infrastructure
 
-**Version 1.6 — complete course**
+**Version 1.7 — complete course**
 Author: Timothy E. Roxey, Eclectic Technologies
 
 ---
@@ -49,7 +49,7 @@ When you pick your sector at Module 0, the course does not require that prebuilt
 
 ## Status and roadmap
 
-This is **v1.6**, a complete static repository — every core module, the bridge, both branches, and the capstone are fully written, with a glossary, a reading list, and the Course Notes collection in `resources/`. Sector selection and progress are handled by reading the routing above and working through the folders in order.
+This is **v1.7**, a complete static repository — every core module, the bridge, both branches, and the capstone are fully written, with a glossary, a reading list, and the Course Notes collection in `resources/`. Sector selection and progress are handled by reading the routing above and working through the folders in order.
 
 A later version is planned to become a **live form** that gathers a student's progress and, on request, produces an email summarizing where they are in the course. The seed for that lives in [`resources/progress-tracker.md`](resources/progress-tracker.md). It is a design placeholder for now, not a working feature.
 
@@ -75,6 +75,7 @@ A later version is planned to become a **live form** that gathers a student's pr
 
 ## Changelog
 
+- **v1.7 (2026-11-29) — First lesson refresh.** In Set Three's *A License Is a Finding*, the sentence recalling Set One's layers now says "the function the facility is built to perform" rather than "the job the device is built to do", matching how the design basis layers define the first layer. Recorded in the page's revision record, under the refresh rule in CONVENTIONS.
 - **v1.6 (2026-11-28) — Set Three of the Lessons.** Adds *Set Three: What It Takes to License It*, with its overview and its first lesson, *A License Is a Finding*, placed in the course ahead of its Substack companion on 13 December 2026. The set teaches from the SMR licensing site, which governs wherever a lesson and the site differ; this is the arrangement agreed for the licensing site. CONVENTIONS records it, together with how a course-first lesson is noted until its companion is out.
 - **v1.5 (2026-11-28) — The Lessons move into the course.** New `lessons/` folder, one folder per set and one page per lesson, with an index of all sets and an overview for each. Set One's four lessons and Set Two's first are carried as published on Substack, checked against the live posts, with links between lessons pointing to the course pages. A Lessons group sits in the side panel under the Course Map, so every set is visible from every page. Each Substack post becomes a companion that introduces its lesson and links here. The renderer now resolves images relative to their page, and images are sized to the page width. CONVENTIONS gains a Lessons section, including how a lesson is refreshed to stay coherent with the corpus. No module, branch, or capstone text changed.
 - **v1.4 (2026-10-13) — Command Broker unit conformed to The Broker (FD-BR).** Module 4 unit 02 rewritten: the Command Broker is the qualified human role that authorizes above-line actions; independence, determinism and minimality are now properties of the Gate, which enforces but never authorizes. New sections on why the Broker is a human, what makes an authorization count, and advance discharge under Mode of Discharge (FD-BL-D1). The arbiter result is unchanged. Module 4 README, course map and reviewer preview updated to match.
