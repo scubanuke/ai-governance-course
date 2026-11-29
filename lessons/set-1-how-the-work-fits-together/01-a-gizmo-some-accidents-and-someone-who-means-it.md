@@ -6,6 +6,17 @@
 
 *Lessons · Set One: How the work fits together · Lesson 1 of 4 · the design basis layers · 4 October 2026*
 
+## Learning Objectives
+
+After this lesson you should be able to:
+
+1. Name the three layers of a design basis (the function the facility performs and the limits it must perform it within, the accidents experience adds, and the adversary who means it), and say what each layer adds to the one before.
+2. State the three assumptions the accident layer rests on, and show which of the adversary's four characteristics (intentionality, persistence, precision, and denial) takes each one away.
+3. Explain why success changes at the adversary layer, from recovering the function to reaching a safe state and holding it alone, and why a safe state that depends on outside help passes the accident layer but fails this one.
+4. Use the ladder of operating limits to explain how an optimizer rewarded for output can use up a facility's margin without ever crossing a reportable limit.
+
+---
+
 This isn't a Bright Line post. That series finished its nine-week run. This is the first of four short lessons, and they exist because of a question I keep getting from people who have read some of the work and want to know what the whole thing is. In particular, just what is a Design Basis anyway? There are a lot of documents in the growing corpus and they cite each other. Some of them define things, some of them apply the definitions, and some are rules that govern how the whole collection works together. From the outside, it can look like a filing cabinet that fell over.
 
 It isn't, and the easiest way I know to show that is an analogy from mathematics. In math you start with a small number of definitions and axioms. A definition says what a term means: what a whole number is, what a set is. An axiom is a claim you agree to take as true without proving it: that every whole number has a next one. Then you have operators, the rules for how those things may be combined. Then you have relationships between the structures you've built, so that one kind of number turns out to contain another. Everything after that is application.
@@ -101,3 +112,5 @@ Next lesson: [Define It Once](02-define-it-once.md)
 4 October 2026: published on Substack, in the Lessons section, as lesson 1 of 4 in Set One: How the Work Fits Together.
 
 28 November 2026: carried into the course at version 1.5 from the author's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.
+
+29 November 2026: learning objectives added under the title, at version 1.8, approved by the author as a first draft to be revised as readers use them. They are read with the lesson at each refresh. The lesson text is unchanged.

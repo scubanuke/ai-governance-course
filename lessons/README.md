@@ -13,6 +13,8 @@ Four lessons, complete. They show the shape of the body of work, the way a mathe
 3. [A Rule Has to Earn It](set-1-how-the-work-fits-together/03-a-rule-has-to-earn-it.md): the Corpus Rules.
 4. [One Model, Many Rulebooks](set-1-how-the-work-fits-together/04-one-model-many-rulebooks.md): the comprehensive document.
 
+Each lesson opens with its learning objectives. Two companion pages go with the set: [For Instructors](set-1-how-the-work-fits-together/for-instructors.md) and [For Asset Owners and System Engineers](set-1-how-the-work-fits-together/for-asset-owners-and-system-engineers.md).
+
 [Set One overview](set-1-how-the-work-fits-together/README.md)
 
 ## Set Two: What It's For

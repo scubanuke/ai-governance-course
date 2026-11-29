@@ -6,6 +6,17 @@
 
 *Lessons · Set One: How the work fits together · Lesson 2 of 4 · the Foundational Definitions · 30 October 2026*
 
+## Learning Objectives
+
+After this lesson you should be able to:
+
+1. Tell a definition from an axiom, and apply the test for when an idea earns a Foundational Definition.
+2. Say in plain words what each of the six definitions and the two determinations in the November 2026 Edition settles.
+3. Decide whether a given protective function is locally sovereign, and name a single change that would take that property away.
+4. Explain why a document cites a definition by name and section, leaves its version to a register, and relies on editions to say when the family was last coherent.
+
+---
+
 This is the second of four lessons on how the body of work fits together. [The first](01-a-gizmo-some-accidents-and-someone-who-means-it.md) was about the layers: a design basis that says what a thing is for, the accidents experience teaches it to survive, and the adversary who removes the assumptions those accidents rest on. If you haven't read it, you don't need to before this one, but it helps.
 
 In that lesson I borrowed a frame from mathematics. You start with a few definitions and axioms, add the rules for combining them, notice the relationships between what you've built, and everything after that is application. The layers were the relationships, and the three assumptions under the accident list were that layer's axioms. Today is the definitions. A definition isn't an axiom. An axiom claims something about the world and could turn out to be wrong. A definition only says what a word will mean here; it can be clear or unclear, useful or not, but it can't be false.
@@ -103,3 +114,5 @@ Next lesson: [A Rule Has to Earn It](03-a-rule-has-to-earn-it.md)
 30 October 2026: published on Substack, in the Lessons section, as lesson 2 of 4 in Set One: How the Work Fits Together.
 
 28 November 2026: carried into the course at version 1.5 from the author's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.
+
+29 November 2026: learning objectives added under the title, at version 1.8, approved by the author as a first draft to be revised as readers use them. They are read with the lesson at each refresh. The lesson text is unchanged.

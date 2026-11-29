@@ -1,6 +1,6 @@
 # Course Map — Design Basis for AI Governance
 
-**Version 1.7.** This is the syllabus for the complete course; the folders mirror it.
+**Version 1.8.** This is the syllabus for the complete course; the folders mirror it.
 
 The through-line is the **method** — how a design basis is derived and how a facility class is carved. The energy, nuclear, and data-center material are worked examples hanging off that spine, not the only supported paths.
 
@@ -10,7 +10,7 @@ The through-line is the **method** — how a design basis is derived and how a f
 
 ## Lessons — a second way in
 
-Beside the course's own path sit the **Lessons**, short pieces that first ran on Substack and teach the body of work one idea at a time. They run in sets, each set answering one question over as many lessons as it needs. Set One, *How the Work Fits Together*, is complete at four lessons; Set Two, *What It's For*, is under way; Set Three, *What It Takes to License It*, teaches from the SMR licensing site over eight lessons and has its first in place. The lessons are not required for the capstone. Each lesson page ends by pointing to the modules it draws on, and the [Lessons index](lessons/README.md) lists every set.
+Beside the course's own path sit the **Lessons**, short pieces that first ran on Substack and teach the body of work one idea at a time. They run in sets, each set answering one question over as many lessons as it needs. Set One, *How the Work Fits Together*, is complete at four lessons; Set Two, *What It's For*, is under way; Set Three, *What It Takes to License It*, teaches from the SMR licensing site over eight lessons and has its first in place. The lessons are not required for the capstone. Set One also carries learning objectives on each lesson and two companion pages, one for instructors and one for asset owners and system engineers. Each lesson page ends by pointing to the modules it draws on, and the [Lessons index](lessons/README.md) lists every set.
 
 ---
 

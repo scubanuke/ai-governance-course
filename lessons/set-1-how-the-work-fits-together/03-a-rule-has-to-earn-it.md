@@ -6,6 +6,17 @@
 
 *Lessons · Set One: How the work fits together · Lesson 3 of 4 · the Corpus Rules · 3 November 2026*
 
+## Learning Objectives
+
+After this lesson you should be able to:
+
+1. Tell a corpus rule from a candidate, and explain why a rule is promoted only by governing a case before it happens.
+2. State, in plain words, five of the rules or candidates and the failure each one came from.
+3. Find where an idea is used in a set of documents, not only where it is stated, and explain why the errors tend to sit in the first place rather than the second.
+4. Explain why checks aimed at what changed cannot find what was already wrong, and what an end-to-end read adds.
+
+---
+
 This is the third of four lessons on how the body of work fits together. [The first](01-a-gizmo-some-accidents-and-someone-who-means-it.md) was about the layers of a design basis. [The second](02-define-it-once.md) was about the definitions: each core idea defined once, every other document pointing to it, the whole set dated as an edition.
 
 In the math frame I've been using, the axioms and the definitions come first. Lesson-01 named the accident layer's axioms, and Lesson-02 covered the definitions. Today is the operators, the rules for what you may do with the things you've defined. In this body of work they're called the Corpus Rules, and they govern how documents cite one another, inherit from one another, move ideas between one another, and get corrected.
@@ -99,3 +110,5 @@ Next lesson: [One Model, Many Rulebooks](04-one-model-many-rulebooks.md)
 3 November 2026: published on Substack, in the Lessons section, as lesson 3 of 4 in Set One: How the Work Fits Together.
 
 28 November 2026: carried into the course at version 1.5 from the author's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.
+
+29 November 2026: learning objectives added under the title, at version 1.8, approved by the author as a first draft to be revised as readers use them. They are read with the lesson at each refresh. The lesson text is unchanged.

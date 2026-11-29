@@ -6,6 +6,17 @@
 
 *Lessons · Set One: How the work fits together · Lesson 4 of 4 · the comprehensive document · 10 November 2026*
 
+## Learning Objectives
+
+After this lesson you should be able to:
+
+1. State the governance model in one paragraph: rigor scaled to criticality, the Bright Line drawn on each action's consequence, and a qualified human's authorization above it, given in the moment or in advance.
+2. Apply the four questions (what an instrument does, where its categories sit, what could carry the authorization obligation, and what it would have to add) to a regime you know.
+3. Explain the pattern the regime chapters are written to test, that consequence is recognized but attached to something other than the action, and say what would count as a finding against it.
+4. Identify, for a given standards body or regulator, the route by which it takes in a new requirement.
+
+---
+
 This is the last of four lessons on how the body of work fits together. [The first](01-a-gizmo-some-accidents-and-someone-who-means-it.md) was about the layers of a design basis, [the second](02-define-it-once.md) about the definitions, and [the third](03-a-rule-has-to-earn-it.md) about the rules that keep a large set of documents honest with one another.
 
 In the math frame I've used throughout, you start with definitions and axioms, add the operators, notice the relationships, and everything after that is application. This lesson is the application. It's about one document, still being written, that carries all of the rest to the people who write standards, regulations, guidelines and operating procedures.
@@ -75,3 +86,5 @@ Next set: [Set Two: What It's For](../set-2-what-its-for/README.md)
 10 November 2026: published on Substack, in the Lessons section, as lesson 4 of 4 in Set One: How the Work Fits Together.
 
 28 November 2026: carried into the course at version 1.5 from the author's published kit. The kit was checked paragraph by paragraph against the live post, and where the two differed the live post was followed. Links from one lesson to another now point to the lesson's page in the course rather than to Substack. No other change was made to the text.
+
+29 November 2026: learning objectives added under the title, at version 1.8, approved by the author as a first draft to be revised as readers use them. They are read with the lesson at each refresh. The lesson text is unchanged.

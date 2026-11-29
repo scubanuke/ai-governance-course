@@ -50,7 +50,7 @@ Notes live in `resources/course-notes/`, one file per Note, and are cross-linked
 
 ## Versioning
 
-- The whole course carries a single version at the repository root (README and course-map), currently **1.7**.
+- The whole course carries a single version at the repository root (README and course-map), currently **1.8**.
 - Individual units do not carry their own version numbers in this repository; the course version governs.
 - When a unit changes materially, note it in a short changelog at the bottom of that unit rather than renaming the file.
 
@@ -65,6 +65,7 @@ The `lessons/` folder holds the Lessons, short pieces in the author's voice that
 - **Every lesson page ends the same way:** *Where this sits in the course*, which links the modules the lesson draws on (or says plainly that no module covers it); *In this set*, with previous and next lessons, the set overview, and the index; and *Revision record*, at the end.
 - **A set that teaches from another site.** Where a set draws on another of the author's sites rather than on this course's modules, as Set Three draws on the SMR licensing site, that site is the authority. Each lesson page names the unit it draws on and links to it, cites the site by its concept DOI without a version number, and says in its opening note that where the lesson and the site differ, the site governs. Whoever keeps that site gives notice when a unit a lesson draws on changes in substance. This is an arrangement agreed for the licensing site on 28 November 2026, not an application of the licensing site's rule that the course owns the method and that site its instantiation; that rule does not reach lessons.
 - **Course first.** A lesson whose first home is the course is placed here as the author approved it, with a note saying when its Substack companion is due, and the note is replaced by the publication line once the companion is out.
+- **Learning objectives and companion pages.** A lesson page carries its learning objectives under a *Learning Objectives* heading, after the opening notes and above the lesson text, because every reader needs them; when the lesson is refreshed, its objectives are read in the same act and refreshed with it. What only one audience needs sits on a companion page for the set, one page per audience, beside the set overview (`for-instructors.md`, `for-asset-owners-and-system-engineers.md`). A companion page never summarizes a lesson; it points to it. The set overview and the Lessons index link to the companion pages. Set One carries them first, as the pilot for the sets that follow.
 - **Addresses are stable.** The head notes on the Substack posts point to these pages, so a lesson's filename does not change once published, the same rule as for units.
 
 ## Branch parity
