@@ -125,6 +125,11 @@
     "definition": "the procedure that proportions assessment depth to criticality, assessing the cognitive-layer errors of generative AI. Uses two orthogonal scales: criticality band (Highest/Mid/Lowest) and error class (safety-critical / quality-of-service / compliance)."
   },
   {
+    "term": "Protective functions",
+    "expansion": "",
+    "definition": "the independent safeguards, interlocks, automatic trips, shutdown mechanisms, and other engineered controls that keep a process within safe operating limits or move it to a safe condition when necessary. They are among the highest-consequence actions in a facility. Where one is deterministic and formally testable as deployed, it is outside the Command Broker obligation by the determinism carve-out; that is a finding on scope, not a placement below the **Bright Line**, so a protective function is never below the line because of what kind of component it is. **Local Sovereignty** is a property of a protective function. *Definition offered by Orlando Stevenson, who reviewed the course's companion document in November 2026.*"
+  },
+  {
     "term": "Local Sovereignty",
     "expansion": "",
     "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). On this course it is embodied by the **Aurora Disruptor**."
