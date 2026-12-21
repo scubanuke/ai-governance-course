@@ -12,7 +12,7 @@ The set teaches from the licensing site, *[Licensing the Small Modular Reactor: 
 
 1. [A License Is a Finding](01-a-license-is-a-finding.md). What a licensing decision is, who can move what, the two regulatory worlds of safety and security, and why a small modular reactor is not a small large reactor. Published on Substack on 19 December 2026.
 2. [The Barriers You Credit](02-the-barriers-you-credit.md). Picking a design family, because the barriers a design credits decide which questions it has to answer. Its Substack companion is due on 26 December 2026.
-3. To come: the design basis as capital, something a later applicant can reference rather than pay for again.
+3. [Pay for It Once](03-pay-for-it-once.md). The design basis as capital, something a later applicant can reference rather than pay for again. Its Substack companion is due on 2 January 2027.
 4. To come: inside the review, and what the staff actually reads.
 5. To come: the calculation from what escapes a damaged core to the size of the planning zone.
 6. To come: security licensing.

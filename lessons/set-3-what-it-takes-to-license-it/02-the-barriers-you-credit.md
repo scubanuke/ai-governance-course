@@ -85,10 +85,12 @@ This set teaches from the licensing site rather than from the course's own modul
 
 ## In this set
 
-Previous lesson: [A License Is a Finding](01-a-license-is-a-finding.md). Next lesson: Lesson 3, on the design basis as capital, is to come.
+Previous lesson: [A License Is a Finding](01-a-license-is-a-finding.md). Next lesson: [Pay for It Once](03-pay-for-it-once.md).
 
 [Set Three: What It Takes to License It, overview](README.md) · [All lessons](../README.md)
 
 ## Revision record
 
-21 December 2026: drafted for placement in the course ahead of its Substack companion on 26 December 2026, from the licensing site's unit *Pick Your Design Family* and its register entries LI-05 and LI-07. Placed for the author's approval; the course version and changelog are updated when it is committed.
+21 December 2026: drafted for placement in the course ahead of its Substack companion on 26 December 2026, from the licensing site's unit *Pick Your Design Family* and its register entries LI-05 and LI-07. Placed at course version 1.10 on the author's approval.
+
+21 December 2026: the next-lesson link now points to Lesson 3, at course version 1.11. The lesson text is unchanged.
