@@ -30,10 +30,11 @@ Four lessons, the first published. Set One showed what the body of work is. Set 
 
 ## Set Three: What It Takes to License It
 
-Eight lessons, the first in place. What it takes to license a small modular reactor in the United States, and where the design basis earns its keep at each step. This set teaches from the licensing site, *Licensing the Small Modular Reactor*, which governs wherever a lesson and the site differ.
+Eight lessons, the first two in place. What it takes to license a small modular reactor in the United States, and where the design basis earns its keep at each step. This set teaches from the licensing site, *Licensing the Small Modular Reactor*, which governs wherever a lesson and the site differ.
 
-1. [A License Is a Finding](set-3-what-it-takes-to-license-it/01-a-license-is-a-finding.md): what a licensing decision is and who can move what. Its Substack companion is scheduled for 13 December 2026.
-2. to 8. To come.
+1. [A License Is a Finding](set-3-what-it-takes-to-license-it/01-a-license-is-a-finding.md): what a licensing decision is and who can move what. Published on Substack on 19 December 2026.
+2. [The Barriers You Credit](set-3-what-it-takes-to-license-it/02-the-barriers-you-credit.md): picking a design family, and why the barriers it credits decide the questions. Its Substack companion is due on 26 December 2026.
+3. to 8. To come, one a week.
 
 [Set Three overview](set-3-what-it-takes-to-license-it/README.md)
 

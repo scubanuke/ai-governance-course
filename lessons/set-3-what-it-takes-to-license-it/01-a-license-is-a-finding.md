@@ -2,9 +2,9 @@
 
 *The first of eight lessons on what it takes to license a small modular reactor, and why the design basis is the part of the application that carries the weight.*
 
-*This lesson appears in the course first. Its Substack companion is scheduled for 13 December 2026. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose unit [What a Licensing Action Is](https://scubanuke.github.io/smr-licensing/#/core/module-0-orientation/00-what-a-licensing-action-is.md) covers the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
+*First published on Substack on 19 December 2026 as [A License Is a Finding](https://timroxey.substack.com/p/a-license-is-a-finding). The lesson first appeared here, in the course. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose unit [What a Licensing Action Is](https://scubanuke.github.io/smr-licensing/#/core/module-0-orientation/00-what-a-licensing-action-is.md) covers the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 1 of 8 · a license is a finding · 13 December 2026*
+*Lessons · Set Three: What It Takes to License It · Lesson 1 of 8 · a license is a finding · 19 December 2026*
 
 The first set of lessons was about what this body of work is: [the layers](../set-1-how-the-work-fits-together/01-a-gizmo-some-accidents-and-someone-who-means-it.md) of a design basis, [the definitions](../set-1-how-the-work-fits-together/02-define-it-once.md), [the rules](../set-1-how-the-work-fits-together/03-a-rule-has-to-earn-it.md), and [the document](../set-1-how-the-work-fits-together/04-one-model-many-rulebooks.md) that carries them to the people who write rulebooks. The second set, still running, is about what it is for, and it opened with [the adversary as an organization](../set-2-what-its-for/01-the-adversary-is-an-organization.md).
 
@@ -66,7 +66,7 @@ This set teaches from the licensing site rather than from the course's own modul
 
 ## In this set
 
-Next lesson: Lesson 2, on picking a design family, is to come.
+Next lesson: [The Barriers You Credit](02-the-barriers-you-credit.md).
 
 [Set Three: What It Takes to License It, overview](README.md) · [All lessons](../README.md)
 
@@ -75,3 +75,5 @@ Next lesson: Lesson 2, on picking a design family, is to come.
 28 November 2026: placed in the course at version 1.6, ahead of its Substack companion, from the author's kit as approved on 20 November 2026. Links from this lesson to earlier lessons point to their pages in the course rather than to Substack. The opening note naming the licensing site as the governing source was added on the conditions agreed with the licensing site for hosting this set; the lesson text itself is unchanged.
 
 29 November 2026: refreshed at course version 1.7. In the paragraph recalling Set One's layers, "the job the device is built to do" now reads "the function the facility is built to perform". The design basis layers define the first layer as the function a facility performs, and "device" was narrower than the construct the lesson restates. The Substack companion does not carry the sentence. Nothing else changed.
+
+21 December 2026: the opening note that said the Substack companion was scheduled for 13 December 2026 is replaced by the publication line. The companion was set for 13 December, did not go out that day, and was published on 19 December 2026. The dateline now carries 19 December 2026, and the next-lesson link points to Lesson 2. The lesson text is unchanged; the bridging paragraph for readers outside nuclear that the Substack companion carries at the end of "Why it matters" is not part of this lesson.

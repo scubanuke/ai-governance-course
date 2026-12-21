@@ -1,7 +1,7 @@
 # Design Basis for AI Governance
 ### A self-paced course in consequence-anchored governance for critical infrastructure
 
-**Version 1.9 — complete course**
+**Version 1.10 — complete course**
 Author: Timothy E. Roxey, Eclectic Technologies
 
 ---
@@ -75,6 +75,7 @@ A later version is planned to become a **live form** that gathers a student's pr
 
 ## Changelog
 
+- **v1.10 (2026-12-21) — Set Three, Lesson 2, and Lesson 1's publication line.** Adds *The Barriers You Credit*, the second lesson of *Set Three: What It Takes to License It*, placed in the course ahead of its Substack companion on 26 December 2026. It draws on the SMR licensing site's unit *Pick Your Design Family* and its register entries LI-05 and LI-07, and it carries learning objectives under the CONVENTIONS rule. In *A License Is a Finding*, the note saying its companion was scheduled for 13 December 2026 becomes a publication line for 19 December 2026, the day it went out, and its dateline is corrected to match; the lesson text is unchanged. The set overview, the Lessons index, the Course Map, and the side panel list Lesson 2.
 - **v1.9 (2026-12-12) — Protective functions in the glossary.** New entry, *Protective functions*, placed beside *Local Sovereignty*, which is a property of a protective function. The definition is the one Orlando Stevenson offered when he reviewed *Governing Generative AI in Critical Infrastructure Control* in November 2026, and he is credited in the entry. Two sentences of the course's own follow it, to guard against placing an action by the kind of component that originates it. The term is the course's own: the December 2026 Edition of the Foundational Definitions does not carry it, so the entry does not point to the Foundational Definitions glossary. Glossary only; no unit text changed.
 - **v1.8 (2026-11-29) — Learning objectives and companion pages for Set One.** Each of Set One's four lessons now opens with its learning objectives, and the set gains two companion pages: *For Instructors*, for a university instructor using the set in a course, and *For Asset Owners and System Engineers*, a self-study page for the people who defend and engineer electric and water facilities. Both sit in the Set One folder and the side panel, and the set overview and Lessons index link to them. The LICENSE now names the Lessons and their companion pages. CONVENTIONS records the pattern, piloted on Set One for the sets that follow. No lesson text changed.
 - **v1.7 (2026-11-29) — First lesson refresh.** In Set Three's *A License Is a Finding*, the sentence recalling Set One's layers now says "the function the facility is built to perform" rather than "the job the device is built to do", matching how the design basis layers define the first layer. Recorded in the page's revision record, under the refresh rule in CONVENTIONS.
