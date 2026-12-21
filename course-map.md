@@ -10,7 +10,7 @@ The through-line is the **method** — how a design basis is derived and how a f
 
 ## Lessons — a second way in
 
-Beside the course's own path sit the **Lessons**, short pieces that first ran on Substack and teach the body of work one idea at a time. They run in sets, each set answering one question over as many lessons as it needs. Set One, *How the Work Fits Together*, is complete at four lessons; Set Two, *What It's For*, is under way; Set Three, *What It Takes to License It*, teaches from the SMR licensing site over eight lessons, one a week, and has its first four in place. The lessons are not required for the capstone. Set One also carries learning objectives on each lesson and two companion pages, one for instructors and one for asset owners and system engineers. Each lesson page ends by pointing to the modules it draws on, and the [Lessons index](lessons/README.md) lists every set.
+Beside the course's own path sit the **Lessons**, short pieces that first ran on Substack and teach the body of work one idea at a time. They run in sets, each set answering one question over as many lessons as it needs. Set One, *How the Work Fits Together*, is complete at four lessons; Set Two, *What It's For*, is under way; Set Three, *What It Takes to License It*, teaches from the SMR licensing site over eight lessons, all now in place, with their Substack companions to follow. The lessons are not required for the capstone. Set One also carries learning objectives on each lesson and two companion pages, one for instructors and one for asset owners and system engineers. Each lesson page ends by pointing to the modules it draws on, and the [Lessons index](lessons/README.md) lists every set.
 
 ---
 

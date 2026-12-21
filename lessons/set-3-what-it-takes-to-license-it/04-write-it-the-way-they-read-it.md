@@ -95,7 +95,7 @@ This set teaches from the licensing site rather than from the course's own modul
 
 ## In this set
 
-Previous lesson: [Pay for It Once](03-pay-for-it-once.md). Next lesson: Lesson 5, from what escapes a damaged core to the size of the planning zone, is to come.
+Previous lesson: [Pay for It Once](03-pay-for-it-once.md). Next lesson: [The Ring on the Map](05-the-ring-on-the-map.md).
 
 [Set Three: What It Takes to License It, overview](README.md) · [All lessons](../README.md)
 

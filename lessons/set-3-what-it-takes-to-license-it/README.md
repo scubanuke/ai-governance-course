@@ -14,9 +14,9 @@ The set teaches from the licensing site, *[Licensing the Small Modular Reactor: 
 2. [The Barriers You Credit](02-the-barriers-you-credit.md). Picking a design family, because the barriers a design credits decide which questions it has to answer. Its Substack companion is due on 26 December 2026.
 3. [Pay for It Once](03-pay-for-it-once.md). The design basis as capital, something a later applicant can reference rather than pay for again. Its Substack companion is due on 2 January 2027.
 4. [Write It the Way They Read It](04-write-it-the-way-they-read-it.md). Inside the review, what the staff actually reads, and why an application organized the way the finding is written saves years. Its Substack companion is due on 9 January 2027.
-5. To come: the calculation from what escapes a damaged core to the size of the planning zone.
-6. To come: security licensing.
-7. To come: the military-action layer.
-8. To come: assembling the submittal, and the case for naming every gap with the vehicle that would close it.
+5. [The Ring on the Map](05-the-ring-on-the-map.md). The calculation from what escapes a damaged core to the size of the planning zone, and why a campus is not a module. Its Substack companion is due on 16 January 2027.
+6. [The Adversary on Paper](06-the-adversary-on-paper.md). Security licensing, kept to what the licensing site has published: the written adversary, target sets, cyber scoping on a campus, and what can be said in public. Its Substack companion is due on 23 January 2027.
+7. [A Postulate, Not a Probability](07-a-postulate-not-a-probability.md). The military-action layer, kept to what the licensing site has published: the state-actor postulate, the Conditionality Check, the two design bases, and why intent is never given a probability. Its Substack companion is due on 30 January 2027.
+8. [Name the Gap, Name the Vehicle](08-name-the-gap-name-the-vehicle.md). Assembling the submittal, and the case for naming every gap with the vehicle that would close it and the owner who can move it. Its Substack companion is due on 6 February 2027.
 
 The earlier sets are [Set One: How the Work Fits Together](../set-1-how-the-work-fits-together/README.md) and [Set Two: What It's For](../set-2-what-its-for/README.md), which is still running. [All lessons](../README.md)
