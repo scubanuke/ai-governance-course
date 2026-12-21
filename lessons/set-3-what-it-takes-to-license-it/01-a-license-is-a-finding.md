@@ -6,6 +6,17 @@
 
 *Lessons · Set Three: What It Takes to License It · Lesson 1 of 8 · a license is a finding · 19 December 2026*
 
+## Learning Objectives
+
+After this lesson you should be able to:
+
+1. Explain why a licensing decision is a written finding on a record rather than a permission, and say what each part of "reasonable assurance of adequate protection" asks of the applicant.
+2. Trace an application from submission to decision, and say where the design basis is tested along the way.
+3. For each party to a licensing action, say what it can change and what it cannot, and name the part of the application the applicant fully owns.
+4. Distinguish the safety question from the security question, and name the four ways a small modular reactor differs from a large reactor for licensing purposes.
+
+---
+
 The first set of lessons was about what this body of work is: [the layers](../set-1-how-the-work-fits-together/01-a-gizmo-some-accidents-and-someone-who-means-it.md) of a design basis, [the definitions](../set-1-how-the-work-fits-together/02-define-it-once.md), [the rules](../set-1-how-the-work-fits-together/03-a-rule-has-to-earn-it.md), and [the document](../set-1-how-the-work-fits-together/04-one-model-many-rulebooks.md) that carries them to the people who write rulebooks. The second set, still running, is about what it is for, and it opened with [the adversary as an organization](../set-2-what-its-for/01-the-adversary-is-an-organization.md).
 
 This third set asks a narrower and more practical question. Someone wants to build a small modular reactor in the United States. What does it take to get a license, and where does a design basis earn its keep along the way? I am going to argue, over eight lessons, that it earns it at every step, and that an applicant who treats the design basis as paperwork to be produced is spending money it could have saved.
@@ -50,6 +61,10 @@ None of those follow from the reactor being small. They follow from what people 
 
 At this first step, the design basis does one thing and does it completely: it is what the finding is written on. A license is not granted to a reactor. It is a conclusion reached about a set of written claims, and the design basis is where those claims are stated, bounded, and supported. Everything that follows in this set builds on that.
 
+## Beyond the reactor
+
+I'm using nuclear licensing as the setting for this set because it is the one place I know where a regulator already works this way, but the idea does not stay inside the reactor. Any decision to let something consequential operate, whether a new protection scheme on the grid, a treatment process at a water plant, or an AI system advising the people who run either, is better made as a finding than as a permission, and a finding is only as good as the stated basis it rests on. Much of the rest of this work argues that we should be asking for exactly that basis before AI goes into a control room. If nuclear is your world, read the set as nuclear. If it isn't, read it as the most mature example we have of what the question looks like when it is asked properly.
+
 ## What the next seven lessons do
 
 Lesson 2 asks you to pick a design family, because the barriers a design credits decide which questions it has to answer. Lesson 3 treats the design basis as capital, something a later applicant can reference rather than pay for again. Lesson 4 goes inside the review and shows what the staff actually reads. Lesson 5 follows the calculation from what escapes a damaged core to the size of the planning zone. Lessons 6 and 7 take security licensing and the military-action layer, at the level the published course already sets out. And Lesson 8 assembles the submittal and makes the case for naming every gap with the vehicle that would close it.
@@ -76,4 +91,4 @@ Next lesson: [The Barriers You Credit](02-the-barriers-you-credit.md).
 
 29 November 2026: refreshed at course version 1.7. In the paragraph recalling Set One's layers, "the job the device is built to do" now reads "the function the facility is built to perform". The design basis layers define the first layer as the function a facility performs, and "device" was narrower than the construct the lesson restates. The Substack companion does not carry the sentence. Nothing else changed.
 
-21 December 2026: the opening note that said the Substack companion was scheduled for 13 December 2026 is replaced by the publication line. The companion was set for 13 December, did not go out that day, and was published on 19 December 2026. The dateline now carries 19 December 2026, and the next-lesson link points to Lesson 2. The lesson text is unchanged; the bridging paragraph for readers outside nuclear that the Substack companion carries at the end of "Why it matters" is not part of this lesson.
+21 December 2026: the opening note that said the Substack companion was scheduled for 13 December 2026 is replaced by the publication line. The companion was set for 13 December, did not go out that day, and was published on 19 December 2026. The dateline now carries 19 December 2026, and the next-lesson link points to Lesson 2. Learning objectives are added above the lesson text, on the author's direction of 21 December 2026, under the course rule that every lesson page carries them; the lesson was placed on 28 November, before that rule was adopted on 29 November. The bridging paragraph for readers outside nuclear, which the Substack companion carries at the end of "Why it matters" on the author's direction of 19 December 2026, is added here as it was published, under a heading of its own, *Beyond the reactor*, after "What the design basis does here"; the author directed on 21 December 2026 that the lesson carry it. Nothing else in the lesson text changed.
