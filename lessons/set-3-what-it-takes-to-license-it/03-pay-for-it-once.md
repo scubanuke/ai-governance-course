@@ -91,10 +91,12 @@ This set teaches from the licensing site rather than from the course's own modul
 
 ## In this set
 
-Previous lesson: [The Barriers You Credit](02-the-barriers-you-credit.md). Next lesson: Lesson 4, inside the review and what the staff actually reads, is to come.
+Previous lesson: [The Barriers You Credit](02-the-barriers-you-credit.md). Next lesson: [Write It the Way They Read It](04-write-it-the-way-they-read-it.md).
 
 [Set Three: What It Takes to License It, overview](README.md) · [All lessons](../README.md)
 
 ## Revision record
 
-21 December 2026: drafted for placement in the course ahead of its Substack companion on 2 January 2027, from the licensing site's units *Part 50 and Part 52* and *Topical Reports*. Placed for the author's approval at course version 1.11.
+21 December 2026: drafted for placement in the course ahead of its Substack companion on 2 January 2027, from the licensing site's units *Part 50 and Part 52* and *Topical Reports*. Placed at course version 1.11 on the author's approval.
+
+21 December 2026: the next-lesson link now points to Lesson 4, at course version 1.12. The lesson text is unchanged.
