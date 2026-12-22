@@ -2,9 +2,9 @@
 
 *The seventh of eight lessons on what it takes to license a small modular reactor. The military-action layer: what can honestly be said about deliberate action by a state, how to check what a favorable result assumed, where AI enters the plant's design basis, and why intent must never be given a probability. It stays inside what the licensing site has already published.*
 
-*This lesson appears in the course first. Its Substack companion is due on 30 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [The Military-Action Layer](https://scubanuke.github.io/smr-licensing/#/core/module-5-military-action-layer/README.md) covers the same ground at a practitioner's depth, in its units on the state-actor layer, the Conditionality Check, the dual design basis, and verification and the risk-assessment bridge. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 19 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [The Military-Action Layer](https://scubanuke.github.io/smr-licensing/#/core/module-5-military-action-layer/README.md) covers the same ground at a practitioner's depth, in its units on the state-actor layer, the Conditionality Check, the dual design basis, and verification and the risk-assessment bridge. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 7 of 8 · the military-action layer · 30 January 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 7 of 8 · the military-action layer · 19 January 2027*
 
 ## Learning Objectives
 
@@ -108,3 +108,5 @@ Previous lesson: [The Adversary on Paper](06-the-adversary-on-paper.md). Next le
 ## Revision record
 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 30 January 2027, from the licensing site's module *The Military-Action Layer* and its register entries LI-05 and LI-10, confined to what that site has published. Placed for the author's approval at course version 1.12.
+
+22 December 2026: the date of its Substack companion moves from 30 January 2027 to 19 January 2027, on the author's schedule for the set, at course version 1.13. The lesson text is unchanged.

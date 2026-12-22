@@ -2,9 +2,9 @@
 
 *The fifth of eight lessons on what it takes to license a small modular reactor. How the planning zone around a reactor is calculated rather than drawn, from what could escape a damaged core to the distance at which protective action stops being warranted, and why the answer for a campus is not the answer for a module.*
 
-*This lesson appears in the course first. Its Substack companion is due on 16 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Consequence and Source Term](https://scubanuke.github.io/smr-licensing/#/core/module-3-consequence-and-source-term/README.md) covers the same ground at a practitioner's depth, in its units on the mechanistic source term, on the path from dose to zone, and on aggregate inventory. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 4 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Consequence and Source Term](https://scubanuke.github.io/smr-licensing/#/core/module-3-consequence-and-source-term/README.md) covers the same ground at a practitioner's depth, in its units on the mechanistic source term, on the path from dose to zone, and on aggregate inventory. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 5 of 8 · from source term to zone · 16 January 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 5 of 8 · from source term to zone · 4 January 2027*
 
 ## Learning Objectives
 
@@ -96,3 +96,5 @@ Previous lesson: [Write It the Way They Read It](04-write-it-the-way-they-read-i
 ## Revision record
 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 16 January 2027, from the licensing site's module *Consequence and Source Term* and its register entry LI-06. Placed for the author's approval at course version 1.12.
+
+22 December 2026: the date of its Substack companion moves from 16 January 2027 to 4 January 2027, on the author's schedule for the set, at course version 1.13. The lesson text is unchanged.

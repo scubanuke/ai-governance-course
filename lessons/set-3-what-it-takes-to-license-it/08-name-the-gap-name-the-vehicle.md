@@ -2,9 +2,9 @@
 
 *The last of eight lessons on what it takes to license a small modular reactor. Assembling the submittal, reading it in both directions, pre-answering the hard questions, and the one rule the whole set has been building toward: where the record does not conform, say so, say what would close it, and say who can move it.*
 
-*This lesson appears in the course first. Its Substack companion is due on 6 February 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Assembling a Submittal](https://scubanuke.github.io/smr-licensing/#/bridge/module-6-assembling-a-submittal/README.md) covers the same ground at a practitioner's depth, in its units on the three-track package, on matrices and anticipated requests for additional information, and on naming the gap and the vehicle. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 22 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Assembling a Submittal](https://scubanuke.github.io/smr-licensing/#/bridge/module-6-assembling-a-submittal/README.md) covers the same ground at a practitioner's depth, in its units on the three-track package, on matrices and anticipated requests for additional information, and on naming the gap and the vehicle. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 8 of 8 · name the gap, name the vehicle · 6 February 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 8 of 8 · name the gap, name the vehicle · 22 January 2027*
 
 ## Learning Objectives
 
@@ -57,7 +57,7 @@ A gap stated with its closure does the opposite. It tells the reviewer the appli
 
 A well-formed gap statement has four elements, and missing any one turns it back into an admission.
 
-**The gap**, stated as a specific shortfall rather than an area of uncertainty. "The method for scoping critical digital assets across a campus does not exist" is a gap. "Cyber security for multi-module campuses is an evolving area" is a mood. **The provision** it sits under, so the reviewer knows which finding it bears on, or the plain statement that there is none, which is itself information. **The vehicle**, the specific instrument or process that would close it: a guidance update, a regulatory guide revision, a rulemaking petition, a statute, an applicant demonstration accepted on the record. And **the owner**, who can actually move that vehicle: the Commission, the industry consensus process, an interagency process, the applicant, or Congress. The owner is the element most often left out and the one that does the most work, because a gap without an owner is an observation, and observations do not close.
+**The gap**, stated as a specific shortfall rather than an area of uncertainty. "The scoping method for critical digital assets has no way to record that one asset is critical to twelve modules at once" is a gap. "Cyber security for multi-module campuses is an evolving area" is a mood. **The provision** it sits under, so the reviewer knows which finding it bears on, or the plain statement that there is none, which is itself information. **The vehicle**, the specific instrument or process that would close it: a guidance update, a regulatory guide revision, a rulemaking petition, a statute, an applicant demonstration accepted on the record. And **the owner**, who can actually move that vehicle: the Commission, the industry consensus process, an interagency process, the applicant, or Congress. The owner is the element most often left out and the one that does the most work, because a gap without an owner is an observation, and observations do not close.
 
 The phrase that fails all four at once is "will be addressed." It names no shortfall, no provision, no vehicle, and no owner, and its only function in a document is to look like a commitment while being none.
 
@@ -100,3 +100,7 @@ Previous lesson: [A Postulate, Not a Probability](07-a-postulate-not-a-probabili
 ## Revision record
 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 6 February 2027, from the licensing site's module *Assembling a Submittal* and its issue register. Placed for the author's approval at course version 1.12.
+
+22 December 2026: the example gap statement under *The four elements* is corrected to follow the licensing site, at course version 1.13. The scoping method does reach a campus, as the sixth lesson says; what it lacks is a way to record how many modules one asset is critical to.
+
+22 December 2026: the date of its Substack companion moves from 6 February 2027 to 22 January 2027, on the author's schedule for the set, at course version 1.13. No other text changes with the date.

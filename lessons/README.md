@@ -34,12 +34,12 @@ Eight lessons, all in place. What it takes to license a small modular reactor in
 
 1. [A License Is a Finding](set-3-what-it-takes-to-license-it/01-a-license-is-a-finding.md): what a licensing decision is and who can move what. Published on Substack on 19 December 2026.
 2. [The Barriers You Credit](set-3-what-it-takes-to-license-it/02-the-barriers-you-credit.md): picking a design family, and why the barriers it credits decide the questions. Its Substack companion is due on 26 December 2026.
-3. [Pay for It Once](set-3-what-it-takes-to-license-it/03-pay-for-it-once.md): the design basis as capital, referenced by the next applicant instead of paid for again. Its Substack companion is due on 2 January 2027.
-4. [Write It the Way They Read It](set-3-what-it-takes-to-license-it/04-write-it-the-way-they-read-it.md): inside the review, and why an application organized the way the finding is written saves years. Its Substack companion is due on 9 January 2027.
-5. [The Ring on the Map](set-3-what-it-takes-to-license-it/05-the-ring-on-the-map.md): from source term to planning zone, and why a campus is not a module. Its Substack companion is due on 16 January 2027.
-6. [The Adversary on Paper](set-3-what-it-takes-to-license-it/06-the-adversary-on-paper.md): security licensing, as the licensing site has published it. Its Substack companion is due on 23 January 2027.
-7. [A Postulate, Not a Probability](set-3-what-it-takes-to-license-it/07-a-postulate-not-a-probability.md): the military-action layer and the two design bases, as the licensing site has published them. Its Substack companion is due on 30 January 2027.
-8. [Name the Gap, Name the Vehicle](set-3-what-it-takes-to-license-it/08-name-the-gap-name-the-vehicle.md): assembling the submittal, and the rule the set builds to. Its Substack companion is due on 6 February 2027.
+3. [Pay for It Once](set-3-what-it-takes-to-license-it/03-pay-for-it-once.md): the design basis as capital, referenced by the next applicant instead of paid for again. Its Substack companion is due on 29 December 2026.
+4. [Write It the Way They Read It](set-3-what-it-takes-to-license-it/04-write-it-the-way-they-read-it.md): inside the review, and why an application organized the way the finding is written saves years. Its Substack companion is due on 1 January 2027.
+5. [The Ring on the Map](set-3-what-it-takes-to-license-it/05-the-ring-on-the-map.md): from source term to planning zone, and why a campus is not a module. Its Substack companion is due on 4 January 2027.
+6. [The Adversary on Paper](set-3-what-it-takes-to-license-it/06-the-adversary-on-paper.md): security licensing, as the licensing site has published it. Its Substack companion is due on 16 January 2027.
+7. [A Postulate, Not a Probability](set-3-what-it-takes-to-license-it/07-a-postulate-not-a-probability.md): the military-action layer and the two design bases, as the licensing site has published them. Its Substack companion is due on 19 January 2027.
+8. [Name the Gap, Name the Vehicle](set-3-what-it-takes-to-license-it/08-name-the-gap-name-the-vehicle.md): assembling the submittal, and the rule the set builds to. Its Substack companion is due on 22 January 2027.
 
 [Set Three overview](set-3-what-it-takes-to-license-it/README.md)
 

@@ -2,9 +2,9 @@
 
 *The third of eight lessons on what it takes to license a small modular reactor. Why a design basis written to the right standard stops being a cost and becomes capital, something the next applicant references instead of paying for again.*
 
-*This lesson appears in the course first. Its Substack companion is due on 2 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose units [Part 50 and Part 52](https://scubanuke.github.io/smr-licensing/#/core/module-1-licensing-pathways/00-part-50-and-part-52.md) and [Topical Reports](https://scubanuke.github.io/smr-licensing/#/core/module-1-licensing-pathways/02-topical-reports.md) cover the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 29 December 2026. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose units [Part 50 and Part 52](https://scubanuke.github.io/smr-licensing/#/core/module-1-licensing-pathways/00-part-50-and-part-52.md) and [Topical Reports](https://scubanuke.github.io/smr-licensing/#/core/module-1-licensing-pathways/02-topical-reports.md) cover the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 3 of 8 · the design basis as capital · 2 January 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 3 of 8 · the design basis as capital · 29 December 2026*
 
 ## Learning Objectives
 
@@ -100,3 +100,5 @@ Previous lesson: [The Barriers You Credit](02-the-barriers-you-credit.md). Next 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 2 January 2027, from the licensing site's units *Part 50 and Part 52* and *Topical Reports*. Placed at course version 1.11 on the author's approval.
 
 21 December 2026: the next-lesson link now points to Lesson 4, at course version 1.12. The lesson text is unchanged.
+
+22 December 2026: the date of its Substack companion moves from 2 January 2027 to 29 December 2026, on the author's schedule for the set, at course version 1.13. The lesson text is unchanged.

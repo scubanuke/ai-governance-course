@@ -2,9 +2,9 @@
 
 *The sixth of eight lessons on what it takes to license a small modular reactor. Security licensing: the written adversary a plant is designed against, what physical and cyber protection have to show, why the trip survives a compromise that the operators' picture may not, and how much of any of this can be said in public. It stays inside what the licensing site has already published.*
 
-*This lesson appears in the course first. Its Substack companion is due on 23 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Security Licensing](https://scubanuke.github.io/smr-licensing/#/core/module-4-security-licensing/README.md) covers the same ground at a practitioner's depth, in its units on the design-basis threat and physical protection, on cyber security under 10 CFR 73.54, and on Safeguards Information. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 16 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [Security Licensing](https://scubanuke.github.io/smr-licensing/#/core/module-4-security-licensing/README.md) covers the same ground at a practitioner's depth, in its units on the design-basis threat and physical protection, on cyber security under 10 CFR 73.54, and on Safeguards Information. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 6 of 8 · security licensing · 23 January 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 6 of 8 · security licensing · 16 January 2027*
 
 ## Learning Objectives
 
@@ -94,3 +94,5 @@ Previous lesson: [The Ring on the Map](05-the-ring-on-the-map.md). Next lesson: 
 ## Revision record
 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 23 January 2027, from the licensing site's module *Security Licensing* and its register entry LI-01, confined to what that site has published. Placed for the author's approval at course version 1.12.
+
+22 December 2026: the date of its Substack companion moves from 23 January 2027 to 16 January 2027, on the author's schedule for the set, at course version 1.13. The lesson text is unchanged.

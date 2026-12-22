@@ -2,9 +2,9 @@
 
 *The fourth of eight lessons on what it takes to license a small modular reactor. Inside the review: what the staff actually reads, how they read it, and why the applicant who organizes the design basis the way the finding is written saves years.*
 
-*This lesson appears in the course first. Its Substack companion is due on 9 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [What the Staff Reviews](https://scubanuke.github.io/smr-licensing/#/core/module-2-what-the-staff-reviews/README.md) covers the same ground at a practitioner's depth, in its units on application content and the General Design Criteria, on requests for additional information and the Safety Evaluation, and on the conformance matrix. Where this lesson and the licensing site differ, the licensing site governs.*
+*This lesson appears in the course first. Its Substack companion is due on 1 January 2027. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose module [What the Staff Reviews](https://scubanuke.github.io/smr-licensing/#/core/module-2-what-the-staff-reviews/README.md) covers the same ground at a practitioner's depth, in its units on application content and the General Design Criteria, on requests for additional information and the Safety Evaluation, and on the conformance matrix. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 4 of 8 · what the reviewer reads · 9 January 2027*
+*Lessons · Set Three: What It Takes to License It · Lesson 4 of 8 · what the reviewer reads · 1 January 2027*
 
 ## Learning Objectives
 
@@ -102,3 +102,5 @@ Previous lesson: [Pay for It Once](03-pay-for-it-once.md). Next lesson: [The Rin
 ## Revision record
 
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 9 January 2027, from the licensing site's module *What the Staff Reviews*. Placed for the author's approval at course version 1.12.
+
+22 December 2026: the date of its Substack companion moves from 9 January 2027 to 1 January 2027, on the author's schedule for the set, at course version 1.13. The lesson text is unchanged.
