@@ -2,9 +2,9 @@
 
 *The second of eight lessons on what it takes to license a small modular reactor. Why an applicant's first real choice is a design family, and why the barriers that family credits decide which questions the design basis has to answer.*
 
-*This lesson appears in the course first. Its Substack companion is due on 26 December 2026. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose unit [Pick Your Design Family](https://scubanuke.github.io/smr-licensing/#/core/module-0-orientation/01-pick-your-design-family.md) covers the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
+*First published on Substack on 27 December 2026 as [The Barriers You Credit](https://timroxey.substack.com/p/the-barriers-you-credit). The lesson first appeared here, in the course. It draws on the licensing site, [Licensing the Small Modular Reactor: A Course and an Issue Register](https://doi.org/10.5281/zenodo.22753013), whose unit [Pick Your Design Family](https://scubanuke.github.io/smr-licensing/#/core/module-0-orientation/01-pick-your-design-family.md) covers the same ground at a practitioner's depth. Where this lesson and the licensing site differ, the licensing site governs.*
 
-*Lessons · Set Three: What It Takes to License It · Lesson 2 of 8 · the barriers you credit · 26 December 2026*
+*Lessons · Set Three: What It Takes to License It · Lesson 2 of 8 · the barriers you credit · 27 December 2026*
 
 ## Learning Objectives
 
@@ -94,3 +94,5 @@ Previous lesson: [A License Is a Finding](01-a-license-is-a-finding.md). Next le
 21 December 2026: drafted for placement in the course ahead of its Substack companion on 26 December 2026, from the licensing site's unit *Pick Your Design Family* and its register entries LI-05 and LI-07. Placed at course version 1.10 on the author's approval.
 
 21 December 2026: the next-lesson link now points to Lesson 3, at course version 1.11. The lesson text is unchanged.
+
+28 December 2026: the opening note that said the Substack companion was due on 26 December 2026 is replaced by the publication line. The companion was planned for 26 December and was published on 27 December 2026. The dateline now carries 27 December 2026. The lesson text is unchanged.
